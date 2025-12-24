@@ -1,0 +1,23 @@
+{
+    "name": "@apiox/cli",
+    "version": "0.1.0",
+    "type": "module",
+    "bin": {
+        "apiox": "./dist/index.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js"
+    },
+    "dependencies": {
+        "@apiox/core": "*",
+        "body-parser": "^2.2.1",
+        "chalk": "^5.3.0",
+        "commander": "^11.1.0",
+        "cors": "^2.8.5",
+        "express": "^5.2.1"
+    },
+    "devDependencies": {
+        "@types/node": "^20.10.0"
+    }
+}

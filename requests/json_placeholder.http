@@ -1,0 +1,37 @@
+### Get All Posts
+GET https://jsonplaceholder.typicode.com/posts
+
+### Get Single Post
+GET https://jsonplaceholder.typicode.com/posts/1
+
+### Create Post
+POST https://jsonplaceholder.typicode.com/posts
+Content-Type: application/json
+
+{
+  "title": "foo",
+  "body": "bar",
+  "userId": 1
+}
+
+### Update Post (PUT)
+PUT https://jsonplaceholder.typicode.com/posts/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "foo updated",
+  "body": "bar updated",
+  "userId": 1
+}
+
+### Patch Post
+PATCH https://jsonplaceholder.typicode.com/posts/1
+Content-Type: application/json
+
+{
+  "title": "foo patched"
+}
+
+### Delete Post
+DELETE https://jsonplaceholder.typicode.com/posts/1

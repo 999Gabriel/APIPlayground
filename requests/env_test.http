@@ -1,0 +1,20 @@
+### Get with Env Base URL
+GET {{API_URL}}/get
+
+### Bearer Auth with Env Token
+GET {{API_URL}}/bearer
+Authorization: Bearer {{AUTH_TOKEN}}
+
+### Basic Auth (check status)
+GET {{API_URL}}/status/200
+X-User-ID: {{USER_ID}}
+
+### Post with Env Vars
+POST {{API_URL}}/post
+Content-Type: application/json
+
+{
+  "token": "{{AUTH_TOKEN}}",
+  "user": {{USER_ID}},
+  "source": "env-file-test"
+}

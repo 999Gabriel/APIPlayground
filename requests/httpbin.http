@@ -1,0 +1,29 @@
+### Get IP
+GET https://httpbin.org/ip
+
+### Get User Agent
+GET https://httpbin.org/user-agent
+User-Agent: Apiox-Client/1.0
+
+### Test Headers
+GET https://httpbin.org/headers
+X-Custom-Header: MyValue
+X-Another-Header: AnotherValue
+
+### Submit Form Data (JSON simulated)
+POST https://httpbin.org/post
+Content-Type: application/json
+
+{
+    "username": "gabriel",
+    "password": "supersecretpassword"
+}
+
+### Test 404
+GET https://httpbin.org/status/404
+
+### Test 500
+GET https://httpbin.org/status/500
+
+### Delay 3 Seconds
+GET https://httpbin.org/delay/3
